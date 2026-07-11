@@ -1,5 +1,3 @@
-## Hi I'm sucker
-![Альтернативный текст](8619ddf27d52567753c480c0c1e2949b.jpg)
 <!--
 **Alexpro112-sudo/Alexpro112-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
